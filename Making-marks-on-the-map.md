@@ -23,3 +23,23 @@ var marker = new google.maps.Marker({
 ```
 
 
+## Info windows
+
+Create a new info window instance 
+
+- using ```google.maps.InfoWindows```
+- add content 
+- add listener to the marker telling when and where to open InfoWindow
+
+```Javascript
+var infowindow = new google.maps.InfoWindow({
+  content: '<div>Kots live here</div>'
+}); 			  
+marker.addListener('click', function(){
+  infowindow.open(map, marker);
+  });
+```
+In the ```.open(map, marker)``` we pass in:
+
+- ```map``` which we want to open
+- ```marker``` where to anchor it (if we don't pass in marker, we would need to give the infowindow the ```position``` property where it should open)
