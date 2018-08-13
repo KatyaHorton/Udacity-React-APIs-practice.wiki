@@ -155,23 +155,23 @@ map.fitBounds(bounds);
 1. Add buttons (and a bit of HTML and CSS): 
 
 ```HTML
-	<div class='container'>
-			<div class='options-box'>
-				<h1>Find a place to eat in Greenwich</h1>
-				<div>
-					<input id='show-listings' type='button' value='Show listings'>
-					<input id='hide-listings' type='button' value='Hide listings'>	
-				</div>
-			</div>
-			<div id='map'></div>
-		</div>
+<div class='container'>
+ <div class='options-box'>
+  <h1>Find a place to eat in Greenwich</h1>
+ <div>
+  <input id='show-listings' type='button' value='Show listings'> 
+  <input id='hide-listings' type='button' value='Hide listings'>	
+ </div>
+ </div>
+ <div id='map'></div>
+</div>
 ```
 
 2. Add evenListener to each button to make certain functions happen when buttons are clicked: 
 
 ```Javascript
-		document.getElementById('show-listings').addEventListener('click', showListings);
-		document.getElementById('hide-listings').addEventListener('click', hideListings);
+document.getElementById('show-listings').addEventListener('click', showListings);
+document.getElementById('hide-listings').addEventListener('click', hideListings);
 ```
 
 3. Create ```showListings``` function: 
