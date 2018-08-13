@@ -181,23 +181,23 @@ map.fitBounds(bounds);
 2) Same with fitBounds
 
 ```Javascript
-	showListings = () => {
-			var bounds = new google.maps.LatLngBounds();
-			markers.map(marker => {
-				marker.setMap(map);
-				bounds.extend(marker.position);
-			})
-			map.fitBounds(bounds);
-		};
+showListings = () => {
+ var bounds = new google.maps.LatLngBounds();
+ markers.map(marker => {
+  marker.setMap(map);
+  bounds.extend(marker.position);
+ })
+ map.fitBounds(bounds);
+};
 ```
 
 
 4. Add ```hideListenings``` function:
 
 ```Javascript
-	hideListings = ()  => {
-			markers.map(marker => {
-				marker.setMap(null);
-			})
-		} 
+hideListings = ()  => {
+  markers.map(marker => {
+  marker.setMap(null);
+  })
+} 
 ```
