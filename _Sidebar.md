@@ -2,3 +2,4 @@
 
 * [Setting up API keys](https://github.com/KatyaHorton/Udacity-React-APIs-practice/wiki/Setting-up-API-Keys,-first-HTML-map-page)
 * [Markers, InfoWindows, Locations Array, LatLngBounds](https://github.com/KatyaHorton/Udacity-React-APIs-practice/wiki/Making-marks-on-the-map)
+* [STYLISH Google Maps](https://github.com/KatyaHorton/Udacity-React-APIs-practice/wiki/STYLISH-Google-Maps)
