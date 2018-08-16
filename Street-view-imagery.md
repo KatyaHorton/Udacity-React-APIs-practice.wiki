@@ -45,32 +45,55 @@ streetViewService.getPanoramaByLocation(marker.position, radius, getStreetView);
 
 **3.** ```getStreetView``` function: 
 
-1) will take nearby street view location: 
 
 ```Javascript
-function getStreetView(data, status){
- if (status == google.maps.StreetViewStatus.OK){
-  var nearStreetViewLocation = data.location.latLng;
-  var heading = google.maps.geometry.spherical.computeheading(nearStreetViewLocation, marker.position);
-  infowindow.setContent('<div>' + marker.title + '</div><div id='pano'></div>');
-  var panoramaOptions = {
-   position: nearStreetViewLocation,
-   pov: {
-    heading: heading;
-    pitch: 30
-   }
-  };
-  var panorama = new google.maps.StreetViewPanorama(
-    document.getElementById('pano), panoramaOptions);
- } else {
-     infowindow.setContent('<div>' + marker.title + '</div>No street view found </div>');
- }
-}
+function getStreetView(data, status) {
+				if (status == google.maps.StreetViewStatus.OK) {
+					var nearStreetViewLocation = data.location.latLng;
+					
+//compute a heading based on the location of the street View and location of our marker		
+//geometry libraray loads whebn the API is loaded by using libraries=geometry 			
+					var heading = google.maps.geometry.spherical.computeHeading(
+					nearStreetViewLocation, marker.position);	
+					infowindow.setContent('<div>' + marker.title + '</div><div id="pano"></div>');
+//set Our panorama options 
+					var panoramaOptions = {
+//position will be nearest street view we just located						
+						position: nearStreetViewLocation,
+//Point Of View - heading we just located and pitch 30 (looking just above the building)	
+						pov: {
+							heading: heading, 
+							pitch: 30
+						} 
+					};
+
+//creates panorama object and put it inside the info window with ID of pano
+					var panorama = new google.maps.StreetViewPanorama(
+					document.getElementById('pano'), panoramaOptions);
+					
+				} else {
+					infowindow.setContent( '<div>' + marker.title + '</div><img src=' + marker.image + '>')
+				}
+			}
+
+//use streetViewService to get closest image
+//within 50 meters radius 			
+			streetViewService.getPanoramaByLocation(marker.position, radius, getStreetView);
+			infowindow.open(map, marker);
+			  
+        } 
+      };
 ```
 
-**4.**
 
-```Javascript
+**4.** CSS! 
+
+```CSS
+      #pano {
+        width: 200px;
+        height: 200px;
+      }
+
 ```
 
 **5.** 
