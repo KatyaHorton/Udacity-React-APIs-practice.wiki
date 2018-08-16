@@ -4,3 +4,4 @@
 * [Markers, InfoWindows, Locations Array, LatLngBounds](https://github.com/KatyaHorton/Udacity-React-APIs-practice/wiki/Markers,-InfoWindows,-Locations-Array,-LatLngBounds,-Show-and-Hide-Listings)
 * [STYLISH Google Maps](https://github.com/KatyaHorton/Udacity-React-APIs-practice/wiki/STYLISH-Google-Maps)
 * [Street View Imagery, Static Maps API](https://github.com/KatyaHorton/Udacity-React-APIs-practice/wiki/Street-view-imagery)
+* [Geometry and Visualisation](https://github.com/KatyaHorton/Udacity-React-APIs-practice/wiki/Geometry-and-Visualisation)
