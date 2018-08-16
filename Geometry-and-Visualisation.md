@@ -1,3 +1,7 @@
+Text taken from: 
+
+[Udacity](https://classroom.udacity.com/nanodegrees/nd001/parts/c3e7b0d6-ffef-4421-b5fc-6df10fd0a1ae/modules/a2527452-bb9f-431c-bfa7-a20b17992650/lessons/8304370457/concepts/3632a49f-9ce4-45aa-bb1d-859ee9fb1df4)
+
 ## Geometry
 
 The geometry library can be loaded by specifying “libraries=geometry” when loading the JavaScript API in your site. This library does not contain any classes, but rather, contains methods within three namespaces:
