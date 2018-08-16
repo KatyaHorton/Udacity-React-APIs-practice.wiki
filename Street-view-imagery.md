@@ -95,25 +95,17 @@ function getStreetView(data, status) {
       }
 
 ```
+### Notes: 
 
-**5.** 
+- you can use Street View Imagery and embed it in your site or app just like an image
 
-```Javascript
-```
+- you can use street view functionality without a map
 
-**6.**
 
-```Javascript
-```
+# Static maps 
 
-**7.**
+The Maps Static API lets you embed a Google Maps image on your web page without requiring JavaScript or any dynamic page loading.
 
-```Javascript
-```
+[Map Static API Service](https://developers.google.com/maps/documentation/maps-static/intro)
 
-**8.**
 
-```Javascript
-```
-
- 
