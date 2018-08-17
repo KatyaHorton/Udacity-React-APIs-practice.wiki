@@ -8,6 +8,10 @@
 * [Drawing Library, POLYGON](https://github.com/KatyaHorton/Udacity-React-APIs-practice/wiki/Drawing-Library,-POLYGON)
 
 
-[API Services]()
+[API Services](https://github.com/KatyaHorton/Udacity-React-APIs-practice/wiki/Google-Services)
 
+* [Geocoding service](https://github.com/KatyaHorton/Udacity-React-APIs-practice/wiki/Geocoding)
+* [Geocoding in the app, client side](https://github.com/KatyaHorton/Udacity-React-APIs-practice/wiki/Geocoding-in-the-APP,-client-side)
+* [Elevation service](https://github.com/KatyaHorton/Udacity-React-APIs-practice/wiki/Elevation-API-service)
+* [Distance Matrix Service](https://github.com/KatyaHorton/Udacity-React-APIs-practice/wiki/Distance-Matrix-Service)
 
